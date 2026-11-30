@@ -1,0 +1,9 @@
+project: savantenvs/libfixmath
+target: fuzz-arith-no64
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-arith-no64/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_arith_no64
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/libfixmath
+target: fuzz-trig
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-trig/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_trig
+    libfuzzer: true
+    timeout: 5
